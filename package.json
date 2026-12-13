@@ -1,0 +1,25 @@
+{
+  "name": "selfheal-qa-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agentic Playwright test generator with self-healing and mutation-checked evals (Claude + MCP)",
+  "scripts": {
+    "app": "tsx demo-app/server.ts",
+    "agent": "tsx src/agent.ts",
+    "evals": "tsx src/evals.ts",
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.87",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
